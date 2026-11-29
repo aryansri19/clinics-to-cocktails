@@ -1837,12 +1837,20 @@
       showBookingConfirmationModal(bookingObj);
     }
 
-    async function submitPayLaterLock() {
+async function submitPayLaterLock() {
       const basics = validateGuestBasics();
       if (!basics) return;
       const promisedDate = document.getElementById("promisedPayDate").value;
+      const todayStr = new Date().toLocaleDateString("en-CA"); // YYYY-MM-DD in local timezone
+      const maxDeadline = "2026-12-04";
+
       if (!promisedDate) {
         alert("Please select the date when you plan to pay.");
+        return;
+      }
+      if (promisedDate < todayStr || promisedDate > maxDeadline) {
+        alert("Please select a payment date on or before 4 December 2026.");
+        document.getElementById("promisedPayDate").value = maxDeadline;
         return;
       }
 
