@@ -901,7 +901,7 @@
       <!-- PASS TIERS -->
       <section class="section">
         <div class="section-header">
-          <span class="section-kicker">Early Bird Offer • Lock Now or Pay Before 4 Nov</span>
+          <span class="section-kicker">Early Bird Offer • Lock Now or Pay Before 4 Dev</span>
           <h2 class="section-title">Choose Your Party Pass</h2>
         </div>
 
@@ -1139,7 +1139,7 @@
           </div>
 
           <div class="form-group">
-            <label for="promisedPayDate">When are you planning to pay? (On or before 4 Nov) *</label>
+            <label for="promisedPayDate">When are you planning to pay? (On or before 4 Dev) *</label>
             <input type="date" id="promisedPayDate" />
           </div>
 
@@ -1212,7 +1212,7 @@
         <div class="kpi-card">
           <div class="kpi-label">Locked &amp; Unpaid</div>
           <div class="kpi-val" id="kpiLockedCount">0</div>
-          <div class="kpi-sub" id="kpiLockedVal">₹0 promised before 4 Nov</div>
+          <div class="kpi-sub" id="kpiLockedVal">₹0 promised before 4 Dev</div>
         </div>
       </div>
 
@@ -2259,7 +2259,7 @@
       document.getElementById("kpiRevenue").textContent = `₹${revenue.toLocaleString("en-IN")}`;
       document.getElementById("kpiPendingSub").textContent = `${pending.length} awaiting screenshot review`;
       document.getElementById("kpiLockedCount").textContent = lockedPasses;
-      document.getElementById("kpiLockedVal").textContent = `₹${lockedValue.toLocaleString("en-IN")} promised before 4 Nov`;
+      document.getElementById("kpiLockedVal").textContent = `₹${lockedValue.toLocaleString("en-IN")} promised before 4 Dev`;
 
       document.getElementById("cnt-pending").textContent = pending.length;
       document.getElementById("cnt-paid").textContent = paid.length;
